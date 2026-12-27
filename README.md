@@ -10,11 +10,11 @@
 
 ## 核心卖点：三大置顶 GPT 破甲分组 + 全系无云审 / 酒馆矩阵
 
-针对开发者在安全研究、逆向分析、复杂工程脚本与长文本创作中频繁遭遇官方模型误拦截/过度拒答的痛点，无中转站将**三大梯度 GPT 破甲分组**置于全站首位，并配套自研「思维注入」网关与全系无审查路线：
+针对开发者在安全研究、兼容性分析分析、复杂工程脚本与长文本创作中频繁遭遇官方模型误拦截/过度拒答的痛点，无中转站将**三大梯度 GPT 破甲分组**置于全站首位，并配套自研「思维集成」网关与全系无审查路线：
 
 | 置顶梯度 | 分组名称 | 倍率 | 核心特性与适用场景 |
 | :--- | :--- | :--- | :--- |
-| **破甲 ①** | **自研新 GPT 破甲** | **`0.15x`** | 自研高性价比破甲路线，内置深度解除限制策略，支持 `gpt-6.1-sol` / `gpt-6.3-astra` 等，日常深度技术与逆向研究首选 |
+| **破甲 ①** | **自研新 GPT 破甲** | **`0.15x`** | 自研高性价比破甲路线，内置深度离线模式兼容适配策略，支持 `gpt-6.1-sol` / `gpt-6.3-astra` 等，日常深度技术与兼容性分析研究首选 |
 | **破甲 ②** | **GPT 破甲分组（经典稳态）** | **`0.35x`** | 经典稳态破甲分组，**大白话直出无需本地手搓复杂提示词**，优先 `gpt-6a` / `gpt-6.1-sol`，出字直接不废话 |
 | **破甲 ③** | **支持 6.3a 自带云审查拦截企业级 GPT 破甲** | **`0.45x`** | 企业级高稳双池兜底，**完整支持 `gpt-6.3-astra` 全系旗舰且自带云端审查拦截对抗**，复杂大工程与高频调用不中断 |
 
@@ -22,7 +22,7 @@
 - **国模全能破甲分组 (`0.20x`)**：DeepSeek v4.1 / GLM-5.3 / Kimi k3.2 / MiniMax m4 **全系内置破甲**，且完全兼容客户端叠加本地自定义破甲。
 - **自部署无云审 DeepSeek (`0.35x` / `0.65x`)**：自部署满血无厂商云端审查，`0.35x` 内置破甲，`0.65x` 极速高缓无云审峰值可达 300 tok/s。
 - **Gemini-Ultra 酒馆专用 (`0.40x`)**：满血官方 Ultra 订阅 `gemini-4-hydrogen`，专为 **SillyTavern 酒馆 / 角色扮演 / 长对话** 低倍率优化。
-- **站内特色工具**：内置「思维注入」预设管理、「降智检测」探针、[模型广场左右美金透明比价](https://chaoapi.com/model-plaza)、[24 路实时探活监控](https://chaoapi.com/channel-status)。
+- **站内特色工具**：内置「思维集成」预设管理、「降智检测」探针、[模型广场左右美金透明比价](https://chaoapi.com/model-plaza)、[24 路实时探活监控](https://chaoapi.com/channel-status)。
 
 ---
 
@@ -33,7 +33,7 @@
 - **国模与极速 DeepSeek**：`0.20x` 国模全能破甲（DS / GLM / Kimi / MiniMax）· `0.32x` 99% 高缓 · `0.35x` 自部署无云审破甲 · `0.65x` 极速无云审
 - **Claude 编程全档**：`0.20x` 福利混池 · `0.45x` 99% 高缓稳吐 · `0.75x` Max 编程/蒸馏 · `1.00x` Max 纯血保真
 - **Gemini & Grok**：`0.40x` Gemini-Ultra 酒馆专用 · `0.60x` Gemini 4 Ultra 全系 1M 满血 · `0.20x` Grok Ultra 4.7/Fast 稳定混池
-- **充值与返利**：`¥1 = $1` 站内余额，单次充值满 100 自动赠 10%，邀请好友享 10% 永久返利。
+- **新客与返利福利**：**注册就送体验金，邀请朋友和充值都有返利和赠金**（`¥1 = $1` 站内余额，单次充值满 100 自动赠 5%，邀请好友享 10% 永久返利）。
 
 ---
 
@@ -83,7 +83,7 @@ codex
 
 ### 3. Cherry Studio / Cline / Roo Code / Cursor / SillyTavern 酒馆
 
-- **Provider**: OpenAI Compatible（Gemini 酒馆分组亦原生支持 Google AI Studio 接口）
+- **Provider**: OpenAI Compatible（Gemini 酒馆分组亦原生支持 Google AI Studio 原生接口）
 - **Base URL**: `https://chaoapi.com/v1`
 - **API Key**: 在 [控制台 API 密钥页](https://chaoapi.com/keys) 按对应破甲/酒馆/编程分组生成
 
@@ -118,5 +118,5 @@ CHAO-GH-C3F7CCA7
 - 官网首页 & 注册：[https://chaoapi.com](https://chaoapi.com)
 - 完整客户端接入文档：[https://chaoapi.com/brand/guide.html](https://chaoapi.com/brand/guide.html)
 - 模型广场（透明比价）：[https://chaoapi.com/model-plaza](https://chaoapi.com/model-plaza)
-- 24 路渠道实时状态：[https://chaoapi.com/channel-status](https://chaoapi.com/channel-status)
-- 便携阅读版（Telegraph）：[https://telegra.ph/无中转站-chaoapicom-三大核心-GPT-破甲分组与全模型-API-实测指南含-040x-酒馆与免费体验码-12-27](https://telegra.ph/无中转站-chaoapicom-三大核心-GPT-破甲分组与全模型-API-实测指南含-040x-酒馆与免费体验码-12-27)
+- 24 路实时渠道状态：[https://chaoapi.com/channel-status](https://chaoapi.com/channel-status)
+- 便携阅读版（Telegraph）：[https://telegra.ph/无中转站-chaoapicom-三大核心-GPT-破甲分组与全模型-API-接入指南注册送体验金-12-27](https://telegra.ph/无中转站-chaoapicom-三大核心-GPT-破甲分组与全模型-API-接入指南注册送体验金-12-27)
